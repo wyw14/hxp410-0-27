@@ -1,0 +1,54 @@
+﻿# Dependencies
+node_modules/
+**/node_modules/
+
+# Build outputs
+dist/
+**/dist/
+build/
+**/build/
+coverage/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Caches / temporary files
+.cache/
+**/.cache/
+.vite/
+**/.vite/
+.parcel-cache/
+.next/
+.nuxt/
+.svelte-kit/
+.tmp/
+tmp/
+temp/
+*.tmp
+*.temp
+*.cache
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large archives / binary bundles
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
