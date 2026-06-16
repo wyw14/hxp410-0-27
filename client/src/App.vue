@@ -9,6 +9,12 @@
         <router-link to="/confess" class="nav-link" :class="{ active: $route.path === '/confess' }">
           倾诉秘密
         </router-link>
+        <router-link to="/admin" class="nav-link" :class="{ active: $route.path === '/admin' }">
+          管理
+        </router-link>
+        <router-link to="/recycle" class="nav-link" :class="{ active: $route.path === '/recycle' }">
+          回收站
+        </router-link>
       </nav>
     </header>
     <main class="main">
@@ -52,7 +58,7 @@
 
 .nav {
   display: flex;
-  gap: 30px;
+  gap: 20px;
 }
 
 .nav-link {
@@ -78,7 +84,7 @@
   flex: 1;
   display: flex;
   justify-content: center;
-  align-items: center;
+  align-items: flex-start;
   padding: 40px 20px;
 }
 
